@@ -4,9 +4,11 @@ AI-Powered Smart Campus Management and Student Assistance System for Sunyani Tec
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the approved architecture, roles, data model, diagrams, API outline, RAG design and security requirements.
 
+School project work for Sunyani Technical University.
+
 ## Project status
 
-The repository contains an implemented full-stack prototype with student and academic administration, documents, announcements, notifications, appointments, administrator analytics and audit logs. It includes permission-filtered RAG retrieval, with optional external embedding and answer generation. Phone OTP is optional and disabled by default in local development; Gmail OTP is not implemented as the active flow. Review `docs/TEST_REPORT.md` for verified local checks and limits before treating this as production-ready.
+The repository contains an implemented full-stack prototype with student and academic administration, documents, announcements, notifications, appointments, administrator analytics and audit logs. It includes permission-filtered RAG retrieval, with optional external embedding and answer generation. Phone OTP is optional and disabled by default in local development; Gmail SMTP supports email verification and password-reset codes when configured. Review `docs/TEST_REPORT.md` for verified local checks and limits before treating this as production-ready.
 
 ## Final documentation
 
