@@ -1,0 +1,26 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.pytest-tmp/
+.ruff_cache/
+*.egg-info/
+
+# JavaScript
+node_modules/
+dist/
+.vite/
+
+# Local runtime data
+uploads/
+storage/
+database_backups/
+*.log
+*.sqlite3
